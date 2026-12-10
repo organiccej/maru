@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://organiccej.github.io/maru/sitemap.xml
