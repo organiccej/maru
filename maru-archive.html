@@ -1,120 +1,693 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MARU ARCHIVE | 마루 부분 시공 · 조색 복원 · 교체 전/후 사례</title>
-  <meta name="description" content="서울·경기·인천·춘천 마루 부분 시공, 조색 복원, 온돌마루·강마루 부분 교체 실제 전/후 시공 아카이브." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>마루 부분 교체, 보수 사례 | 마이홈 리페어 랩</title>
+  <meta name="description" content="찍힌 마루 한 장 교체, 춘천 온돌마루 부분 교체, 마루 틈 보수와 새로 깔기까지 실제 작업 사진을 모았습니다." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://organiccej.github.io/maru/maru-archive.html" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="icon" href="data:," />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="마이홈 리페어 랩" />
+  <meta property="og:title" content="마루 부분 교체, 보수 사례" />
+  <meta property="og:description" content="찍힌 마루 한 장 교체, 춘천 온돌마루 부분 교체, 마루 틈 보수와 새로 깔기까지 실제 작업 사진을 모았습니다." />
+  <meta property="og:url" content="https://organiccej.github.io/maru/maru-archive.html" />
+  <meta property="og:image" content="https://organiccej.github.io/maru/assets/case3-after.jpg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "마루 보수 사례와 글",
+      "url": "https://organiccej.github.io/maru/maru-archive.html",
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://organiccej.github.io/maru/#business",
+      "name": "마이홈 리페어 랩",
+      "url": "https://organiccej.github.io/maru/",
+      "telephone": "+82-10-8424-5425"
+    }
+  ]
+}
+  </script>
+
   <style>
-    :root { --bg:#fff; --bg-off:#f5f5f5; --ink:#000; --ink-sub:#555; --ink-muted:#8c8c8c; --line:#e2e2e2; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    html { font-family:'Pretendard',sans-serif; color:var(--ink); background:var(--bg); }
-    a { text-decoration:none; color:inherit; }
-    img { display:block; width:100%; height:100%; object-fit:cover; }
-    header {
-      position:fixed; top:0; left:0; right:0; height:60px; padding:0 32px; z-index:100;
-      display:flex; align-items:center; justify-content:space-between;
-      background:rgba(255,255,255,0.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--line);
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --surface-soft: #F3F1EC;
+      --ink: #18181B;
+      --ink-sub: #52525B;
+      --ink-muted: #67676F;
+      --accent: #22375A;
+      --accent-soft: #EDF1F7;
+      --line: rgba(24, 24, 27, 0.08);
+      --shadow-sm: 0 4px 20px rgba(24, 24, 27, 0.04);
+      --shadow-md: 0 14px 36px rgba(24, 24, 27, 0.07);
     }
-    .brand { font-size:0.95rem; font-weight:800; letter-spacing:0.14em; }
-    .nav-menu { display:flex; gap:32px; font-size:0.78rem; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; }
-    .nav-contact { font-size:0.78rem; font-weight:700; border:1px solid var(--ink); padding:7px 14px; }
-    .top-banner { padding:120px 48px 56px; border-bottom:1px solid var(--line); }
-    .top-banner span { font-size:0.72rem; font-weight:700; letter-spacing:0.18em; color:var(--ink-muted); display:block; margin-bottom:12px; }
-    .top-banner h1 { font-size:clamp(1.8rem,3.4vw,2.8rem); font-weight:700; margin-bottom:12px; }
-    .top-banner p { font-size:0.95rem; color:var(--ink-sub); }
-    .grid { display:grid; grid-template-columns:repeat(2,1fr); border-bottom:1px solid var(--line); }
-    .card { border-right:1px solid var(--line); border-bottom:1px solid var(--line); }
-    .card:nth-child(2n) { border-right:none; }
-    .ba-pair { display:grid; grid-template-columns:1fr 1fr; border-bottom:1px solid var(--line); }
-    .ba-box { position:relative; aspect-ratio:4/3; background:var(--bg-off); }
-    .ba-box:first-child { border-right:1px solid var(--line); }
-    .ba-badge { position:absolute; top:10px; left:10px; background:rgba(0,0,0,0.72); color:#fff; font-size:0.68rem; font-weight:700; padding:4px 8px; }
-    .body { padding:28px 36px 36px; }
-    .tag { font-size:0.72rem; font-weight:700; color:var(--ink-muted); margin-bottom:8px; display:block; }
-    .body h2 { font-size:1.15rem; font-weight:700; margin-bottom:8px; }
-    .body p { font-size:0.9rem; color:var(--ink-sub); line-height:1.6; }
-    footer { padding:40px 48px; font-size:0.78rem; color:var(--ink-sub); display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
-    @media(max-width:768px) {
-      header { padding:0 20px; } .nav-menu { display:none; }
-      .top-banner { padding:96px 24px 36px; }
-      .grid { grid-template-columns:1fr; } .card { border-right:none; }
-      .body { padding:24px 20px 30px; } footer { padding:32px 24px; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
     }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+    /* 미니멀 브랜드 헤더 */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 249, 246, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: -0.03em;
+    }
+    .brand-en {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-link {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-sub);
+      padding: 7px 13px;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .nav-link:hover { background: var(--surface-soft); color: var(--ink); }
+    .nav-cta {
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      transition: opacity 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.88; }
+    @media (max-width: 680px) {
+      .brand-en, .hide-m { display: none; }
+      .header-inner { height: 58px; }
+    }
+
+    /* 에디토리얼 히어로 섹션 */
+    .hero { padding: 64px 0 56px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    @media (max-width: 840px) {
+      .hero { padding: 42px 0 38px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.6vw, 2.55rem);
+      font-weight: 700;
+      line-height: 1.28;
+      letter-spacing: -0.035em;
+      margin: 0 0 16px;
+      color: var(--ink);
+    }
+    .hero-desc {
+      font-size: 1rem;
+      font-weight: 400;
+      color: var(--ink-sub);
+      margin: 0 0 28px;
+      max-width: 520px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      box-shadow: 0 8px 20px rgba(30, 58, 47, 0.18);
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    .btn-secondary:hover { background: var(--surface-soft); }
+
+    /* 히어로 쇼케이스 프레임 */
+    .showcase-card {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: var(--shadow-md);
+      height: 340px;
+    }
+    @media (max-width: 640px) { .showcase-card { height: 250px; border-radius: 20px; } }
+    .showcase-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .showcase-img.after { animation: fadeLoopAfter 7s infinite ease-in-out; }
+    .showcase-img.before { animation: fadeLoopBefore 7s infinite ease-in-out; }
+    @keyframes fadeLoopAfter {
+      0%, 46% { opacity: 1; transform: scale(1.01); }
+      52%, 95% { opacity: 0; transform: scale(1.04); }
+      100% { opacity: 1; transform: scale(1.01); }
+    }
+    @keyframes fadeLoopBefore {
+      0%, 46% { opacity: 0; transform: scale(1.03); }
+      52%, 95% { opacity: 1; transform: scale(1.0); }
+      100% { opacity: 0; transform: scale(1.03); }
+    }
+    .glass-pill {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 2;
+      background: rgba(24, 24, 27, 0.62);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .showcase-caption {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      padding: 12px 16px;
+      border-radius: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* 공통 섹션 여백 & 타이포 */
+    .section { padding: 64px 0; }
+    .section-white { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec-head { margin-bottom: 32px; }
+    .sec-label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .sec-title {
+      font-size: clamp(1.38rem, 2.6vw, 1.85rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin: 0 0 8px;
+    }
+    .sec-sub {
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    /* 3가지 기준 카드 */
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    @media (max-width: 780px) { .pillar-grid { grid-template-columns: 1fr; } }
+    .pillar-card {
+      background: var(--surface);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .pillar-num {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .pillar-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--ink-sub);
+      margin: 0;
+    }
+
+    /* 지역 필터 필 & 포트폴리오 10선 그리드 */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      background: var(--surface-soft);
+      border: none;
+      color: var(--ink-sub);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 760px) { .work-grid { grid-template-columns: 1fr; gap: 16px; } }
+    .work-card {
+      display: block;
+      background: var(--bg);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .work-ba {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      background: #E4E4E7;
+    }
+    .work-img-box {
+      position: relative;
+      height: 185px;
+      overflow: hidden;
+    }
+    @media (max-width: 640px) { .work-img-box { height: 150px; } }
+    .work-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ba-pill {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(24, 24, 27, 0.58);
+      backdrop-filter: blur(6px);
+      color: #FFFFFF;
+      font-size: 0.68rem;
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+    .ba-pill.after { background: rgba(30, 58, 47, 0.82); }
+    .work-body { padding: 20px 22px; }
+    .work-meta {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .work-body h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 6px;
+      color: var(--ink);
+    }
+    .work-body p {
+      font-size: 0.88rem;
+      color: var(--ink-sub);
+      margin: 0 0 12px;
+    }
+    .work-more {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* 보수 기준 · 정보 게시판 카드 */
+    .board-card {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 28px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .board-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .board-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid var(--line);
+    }
+    .board-item {
+      border-bottom: 1px solid var(--line);
+    }
+    .board-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 6px;
+      transition: background 0.15s;
+    }
+    .board-link:hover { background: var(--surface-soft); border-radius: 10px; }
+    .board-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-right: 8px;
+    }
+    .board-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .board-date {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    /* 거점 지역별 전용 페이지 링크 허브 */
+    .hub-panel {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hub-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .hub-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.2s, color 0.2s;
+    }
+    .hub-link:hover { background: var(--accent); color: #FFFFFF; }
+
+    /* 부드러운 견적 상담 섹션 */
+    .quote-wrap {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 36px 30px;
+      box-shadow: var(--shadow-md);
+    }
+    @media (max-width: 640px) { .quote-wrap { padding: 26px 20px; } }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+    @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+    .field {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 13px 16px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .field:focus {
+      background: #FFFFFF;
+      border-color: var(--accent);
+    }
+    .field-full { grid-column: 1 / -1; min-height: 88px; resize: vertical; }
+    .quote-btns {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    @media (max-width: 640px) { .quote-btns { grid-template-columns: 1fr; } }
+    .submit-sms {
+      background: var(--accent);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 20px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .submit-call {
+      background: var(--surface-soft);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 14px 20px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-align: center;
+      display: block;
+    }
+
+    /* 차분한 SEO 안내 및 푸터 */
+    .seo-note {
+      margin-top: 44px;
+      padding: 24px 26px;
+      background: var(--surface-soft);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.8;
+    }
+    .seo-note strong { color: var(--ink-sub); font-weight: 600; }
+
+    footer {
+      padding: 36px 22px 48px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    /* 추가: 새 내용에 맞춘 부분 */
+    html { scroll-padding-top: 80px; }
+    a[href^="tel:"] { white-space: nowrap; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .btn-primary, .btn-secondary, .nav-link, .nav-cta { display: inline-block; white-space: nowrap; }
+    .showcase-img.after { object-position: 50% 32%; }
+    .check-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+    .check-list li { display: grid; grid-template-columns: 1.1fr 0.8fr 1.5fr; gap: 20px; align-items: center; padding: 18px 4px; border-top: 1px solid var(--line); }
+    .check-list strong { font-weight: 600; }
+    .check-list p { margin: 0; font-size: 0.93rem; color: var(--ink-sub); }
+    .check-list .board-tag { justify-self: start; margin: 0; font-size: 0.85rem; padding: 6px 14px; }
+    .text-link { display: inline-block; margin-top: 14px; padding: 6px 0; font-size: 0.92rem; font-weight: 600; color: var(--accent); }
+    .text-link:hover { text-decoration: underline; }
+    .work-ba.single { grid-template-columns: 1fr; }
+    .work-ba.single img { object-position: 40% 58%; }
+    .work-img-box { height: 230px; }
+    .ba-pill { font-size: 0.78rem; }
+    .board-link > div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; }
+    .faq details { border-top: 1px solid var(--line); }
+    .faq summary { cursor: pointer; padding: 18px 4px; font-weight: 600; }
+    .faq details p { margin: 0; padding: 0 4px 20px; font-size: 0.95rem; color: var(--ink-sub); }
+    .form-grid label { display: grid; gap: 6px; font-size: 0.88rem; font-weight: 600; }
+    .field { font-size: 1rem; }
+    .form-note { margin: 12px 4px 0; font-size: 0.88rem; color: var(--ink-muted); }
+    .submit-copy { background: none; border: 0; padding: 6px 0; font: inherit; font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+    .callbar { display: none; }
+    @media (max-width: 680px) {
+      .hide-m { display: none; }
+      .work-img-box { height: 190px; }
+      .check-list li { grid-template-columns: 1fr; gap: 8px; }
+      .callbar { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 90; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      .callbar a { display: grid; place-items: center; min-height: 50px; border-radius: 999px; font-size: 0.95rem; font-weight: 600; background: var(--surface); box-shadow: var(--shadow-md); border: 1px solid var(--line); }
+      .callbar a + a { background: var(--accent); color: #fff; }
+      footer { padding-bottom: 100px; }
+      .brand { white-space: nowrap; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .showcase-img { animation: none !important; }
+      .showcase-img.before { opacity: 0; }
+    }
+    .post { max-width: 760px; margin: 32px auto 56px; padding: 0 20px; }
+    .post-card { background: var(--surface); border-radius: 24px; padding: clamp(24px, 5vw, 44px); box-shadow: var(--shadow-sm); }
+    .crumb, .date { margin: 0; color: var(--ink-muted); font-size: 0.88rem; }
+    .post h1 { margin: 14px 0 10px; font-size: clamp(1.6rem, 4.4vw, 2.2rem); }
+    .post h2 { margin: 44px 0 12px; font-size: 1.32rem; letter-spacing: -0.03em; }
+    .answer { margin: 26px 0; padding: 20px 22px; border-radius: 16px; background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+    .post table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    .post th, .post td { padding: 12px 4px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .post th { width: 6em; font-weight: 600; }
+    .post figure { margin: 24px 0 0; }
+    .post figure img { display: block; width: 100%; height: auto; border-radius: 16px; }
+    .post figcaption { margin-top: 8px; font-size: 0.88rem; color: var(--ink-muted); }
+    .post p a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .contact { margin-top: 48px; padding: 26px 24px; border-radius: 20px; background: var(--surface-soft); }
+    .contact h2 { margin: 0 0 6px; }
+    .contact p { margin: 0 0 18px; }
+    .page-head { padding: 44px 0 28px; }
+    .page-head h1 { max-width: 16em; }
+    .post ul:not(.check-list), .post ol { margin: 0; padding-left: 1.3em; color: var(--ink-sub); }
+    .post li + li { margin-top: 6px; }
+    .post p { color: var(--ink-sub); margin: 0; } .post p + p { margin-top: 14px; }
+    .post .crumb, .post .date { color: var(--ink-muted); }
+    .post .answer { color: var(--accent); }
+    .post .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .post .narrow img { max-height: 520px; object-fit: cover; }
+    .post .contact .hero-actions { margin-top: 18px; }
+    @media (max-width: 560px) { .post .two { grid-template-columns: 1fr; gap: 0; } }
+    .showcase-card svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .post figure svg { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--surface-soft); }
+    .plain-card { background: var(--bg); border-radius: 20px; padding: 24px 22px; }
+    .plain-card h3 { margin: 0 0 6px; font-size: 1.08rem; }
+    .plain-card p { margin: 0; font-size: 0.93rem; color: var(--ink-sub); }
+    .hub-chips h3 { margin: 0; }
+    .post .table-wrap { overflow-x: auto; }
+    .post .table-wrap table { min-width: 560px; }
+    .post .table-wrap th { width: auto; }
+    .post .plain-card { margin-top: 12px; }
+    .others a { display: inline-block; padding: 8px 6px; text-decoration: underline; text-underline-offset: 3px; }
+    .videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .videos iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #18181B; display: block; }
+    @media (max-width: 680px) { .videos { grid-template-columns: 1fr 1fr; } .videos > :nth-child(3) { display: none; } }
   </style>
 </head>
 <body>
-  <header>
-    <a href="index.html" class="brand">MARU LAB</a>
-    <nav class="nav-menu">
-      <a href="index.html">Main</a>
-      <a href="maru-archive.html">Archive</a>
-    </nav>
-    <a href="tel:010-8145-5425" class="nav-contact">010-8145-5425</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">마이홈 리페어 랩<span class="brand-en">Wood Floor</span></a>
+      <nav class="nav-group" aria-label="주요 메뉴">
+        <a class="nav-link hide-m" href="index.html#check">보수 기준</a>
+        <a class="nav-link hide-m" href="index.html#works">작업 사례</a>
+        <a class="nav-link" href="maru-archive.html">마루 글</a>
+        <a class="nav-cta" href="index.html#quote">견적 상담</a>
+      </nav>
+    </div>
   </header>
-
-  <section class="top-banner">
-    <span>BEFORE &amp; AFTER ARCHIVE</span>
-    <h1>마루 시공 아카이브</h1>
-    <p>부분 시공 · 조색 복원 · 온돌마루 및 강마루 부분 교체 실제 기록입니다.</p>
-  </section>
-
-  <section class="grid">
-    <article class="card">
-      <div class="ba-pair">
-        <div class="ba-box"><img src="assets/case1-before.jpg" alt="case1 before" /><span class="ba-badge">BEFORE</span></div>
-        <div class="ba-box"><img src="assets/case1-after.jpg" alt="case1 after" /><span class="ba-badge">AFTER</span></div>
-      </div>
-      <div class="body">
-        <span class="tag">CASE 01 · 춘천 온돌마루 부분 교체</span>
-        <h2>가구 설치 중 쓸림, 온돌마루 약 1평 부분 교체</h2>
-        <p>찾기 어려운 온돌마루 규격과 색상을 맞춰 최대한 손상 없이 빠르게 교체했습니다.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="ba-pair">
-        <div class="ba-box"><img src="assets/case2-before.jpg" alt="case2 before" /><span class="ba-badge">BEFORE</span></div>
-        <div class="ba-box"><img src="assets/case2-after.jpg" alt="case2 after" /><span class="ba-badge">AFTER</span></div>
-      </div>
-      <div class="body">
-        <span class="tag">CASE 02 · 조색 복원</span>
-        <h2>생활 찍힘·긁힘 국소 부위 조색 복원</h2>
-        <p>전체 철거 없이 손상 부위만 정밀 메움 및 현장 조색으로 자연스럽게 복원했습니다.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="ba-pair">
-        <div class="ba-box"><img src="assets/case3-before.jpg" alt="case3 before" /><span class="ba-badge">BEFORE</span></div>
-        <div class="ba-box"><img src="assets/case3-after.jpg" alt="case3 after" /><span class="ba-badge">AFTER</span></div>
-      </div>
-      <div class="body">
-        <span class="tag">CASE 03 · 강마루 부분 교체</span>
-        <h2>파손 피스 선별 철거 및 신규 규격 교체</h2>
-        <p>주변 마루 결에 맞춰 손상된 피스만 정밀 교체하고 단차와 이음새를 깔끔하게 정리했습니다.</p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="ba-pair">
-        <div class="ba-box"><img src="assets/case4-before.jpg" alt="case4 before" /><span class="ba-badge">BEFORE</span></div>
-        <div class="ba-box"><img src="assets/case4-after.jpg" alt="case4 after" /><span class="ba-badge">AFTER</span></div>
-      </div>
-      <div class="body">
-        <span class="tag">CASE 04 · 마루 틈새·모서리 보수</span>
-        <h2>이음새 벌어짐 및 걸레받이 주변 마감</h2>
-        <p>벌어진 틈새와 까진 모서리 부위를 보강·조색해 깔끔한 바닥 컨디션을 되살렸습니다.</p>
-      </div>
-    </article>
-  </section>
-
+  <main>
+  <section class="page-head"><div class="container"><h1>마루 보수<br />사례와 글</h1><p class="hero-desc" style="margin-bottom: 0;">손상된 만큼만 고친 현장을 모았습니다.</p></div></section>
+  <section class="section section-white"><div class="container"><div class="work-grid">
+      <a class="work-card" href="post-floor-dent-repair-or-replace.html"><div class="work-ba"><div class="work-img-box"><img src="assets/case3-before.jpg" alt="작게 찍힌 자국이 있는 마루" loading="lazy" /><span class="ba-pill">보수 전</span></div><div class="work-img-box"><img src="assets/case3-after.jpg" alt="찍힌 자리의 마루 한 장을 바꾼 모습" loading="lazy" /><span class="ba-pill after">완료</span></div></div>
+        <div class="work-body"><div class="work-meta">마루 한 장 교체</div><h3>찍힌 마루 한 장만 교체</h3><p>찍힌 조각만 떼어 내고 결이 비슷한 마루로 바꿨습니다.</p><span class="work-more">메움과 교체 기준 보기 →</span></div></a>
+      <a class="work-card" href="index.html#quote"><div class="work-ba"><div class="work-img-box"><img src="assets/case1-before.jpg" alt="손상된 마루를 걷어 내고 새 마루를 준비한 모습" loading="lazy" /><span class="ba-pill">작업 중</span></div><div class="work-img-box"><img src="assets/case1-after.jpg" alt="새 온돌마루를 끼운 모습" loading="lazy" /><span class="ba-pill after">완료</span></div></div>
+        <div class="work-body"><div class="work-meta">춘천, 온돌마루</div><h3>온돌마루 약 1평 부분 교체</h3><p>가구를 옮기다 쓸린 곳입니다. 크기와 색이 맞는 온돌마루를 찾아 바꿨습니다.</p><span class="work-more">부분 교체 문의 →</span></div></a>
+      <a class="work-card" href="index.html#quote"><div class="work-ba"><div class="work-img-box"><img src="assets/case2-before.jpg" alt="벽과 마루에 길게 남은 틈" loading="lazy" /><span class="ba-pill">보수 전</span></div><div class="work-img-box"><img src="assets/case2-after.jpg" alt="마루의 긴 틈을 채운 모습" loading="lazy" /><span class="ba-pill after">채운 모습</span></div></div>
+        <div class="work-body"><div class="work-meta">마루 틈 보수</div><h3>길게 남은 마루 틈 채우기</h3><p>바닥에 길게 난 틈을 폭에 맞춘 조각으로 채웠습니다.</p><span class="work-more">틈 보수 문의 →</span></div></a>
+      <a class="work-card" href="index.html#quote"><div class="work-ba"><div class="work-img-box"><img src="assets/case4-before.jpg" alt="기존 마루를 걷어 내는 작업" loading="lazy" /><span class="ba-pill">철거 중</span></div><div class="work-img-box"><img src="assets/case4-after.jpg" alt="새로 깐 원목 무늬 마루" loading="lazy" /><span class="ba-pill after">완료</span></div></div>
+        <div class="work-body"><div class="work-meta">마루 교체</div><h3>걷어 내고 새로 깔기</h3><p>손상된 곳이 넓으면 기존 마루를 철거하고 새로 깝니다.</p><span class="work-more">교체 문의 →</span></div></a>
+    </div></div></section>
+  <section class="section"><div class="container"><div class="board-card"><ul class="board-list">
+      <!-- 새 글 추가: 아래 <li>부터 </li>까지 한 줄을 복사해 이 줄 바로 밑에 붙이고 내용을 바꾸세요 -->
+      <li class="board-item"><a class="board-link" href="post-floor-dent-repair-or-replace.html"><div><span class="board-tag">보수 기준</span><span class="board-title">찍힌 마루, 메울까 한 장을 바꿀까</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
+  </ul></div></div></section>
+  </main>
   <footer>
-    <div>MARU LAB — 마이홈 리페어 랩 · 클래식 복원연구소 | 010-8145-5425</div>
-    <div>© 2026 MARU LAB. All rights reserved.</div>
+    <p style="margin: 0 0 6px; color: var(--ink); font-weight: 600;">마이홈 리페어 랩</p>
+    <p style="margin: 0;">마루 부분 교체, 보수 문의 <a href="tel:010-8424-5425" style="text-decoration: underline;">010-8424-5425</a><br />서울, 경기, 인천, 춘천 출장</p>
+    <p class="others" style="margin: 14px 0 0;">마이홈 리페어 랩의 다른 작업<br /><a href="https://organiccej.github.io/videomen/">도어락 교체·설치</a> <a href="https://organiccej.github.io/deck/">데크 교체·시공</a> <a href="https://organiccej.github.io/Bollardkiller/">주차장 볼라드 설치</a></p>
   </footer>
+  <div class="callbar"><a href="tel:010-8424-5425">전화하기</a><a href="index.html#quote">견적 문의</a></div>
 </body>
 </html>
